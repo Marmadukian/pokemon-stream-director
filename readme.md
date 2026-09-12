@@ -2,11 +2,11 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-Built to remove friction during Pokémon streams and challenge runs. I'm not a front-end dev and mostly hate writing HTML, so AI wrote the majority of the UI and I hand-tweaked it to fit my stream workflow.
+Built to remove friction during Pokémon streams and challenge runs.
 
 A lightweight, self-hosted dashboard built with Python and PokéAPI (`pokebase`). Inspect Pokémon base stats, historical generation data, and wild encounter rates on the fly; manage your live party; run shiny counters; and tap through stream tasks right from your phone.
 
-Includes transparent OBS browser sources for active Pokémon targets, current routes, and party rosters.
+Includes transparent OBS browser sources for active Pokémon targets, current routes, and party rosters. I'm not a front-end dev and mostly hate writing HTML, so AI wrote the majority of the UI and I hand-tweaked it to fit my stream workflow.
 
 ---
 
